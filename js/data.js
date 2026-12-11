@@ -1,6 +1,181 @@
 /* Edit this file to add or update portfolio projects. Keep findings factual; replace demo content with your own results. */ window.portfolioProjects = [
 
 {
+  id: 'consulting-revenue-analytics',
+
+  title: {
+    en: 'Consulting Firm Revenue & Client Analytics',
+    ar: 'تحليل إيرادات وعملاء شركة استشارات'
+  },
+
+  description: {
+    en: 'A six-page Power BI report built on 48,000 billed services at a consulting firm in 2023. It answers four questions: how revenue moved, whether the movement came from price or from volume, how much revenue depends on a small group of clients, and what a rate increase leaves behind when clients buy less.',
+    ar: 'تقرير من ست صفحات في Power BI مبني على 48,000 خدمة مفوترة في شركة استشارات خلال 2023. يجيب عن أربعة أسئلة: كيف تحرك الإيراد، وهل جاء التحرك من السعر أم من الحجم، وما مقدار الإيراد المعتمد على مجموعة صغيرة من العملاء، وماذا يتبقى من الإيراد بعد رفع الأسعار إذا قلّ شراء العملاء.'
+  },
+
+  tools: [
+    'Microsoft Power BI',
+    'Power Query',
+    'DAX',
+    'Data Modeling',
+    'Data Cleaning',
+    'Data Visualization',
+    'Dashboard Design',
+    'What-If Analysis'
+  ],
+
+  categories: [
+    'analysis',
+    'powerbi',
+    'dashboards',
+    'sql'
+  ],
+
+  status: 'completed',
+
+  type: {
+    en: 'Revenue & Client Analytics',
+    ar: 'تحليل الإيرادات وتركز العملاء'
+  },
+
+  businessProblem: {
+    en: 'A consulting firm bills by the hour, so its revenue moves with three things: how many services it sells, the rate each service is billed at, and which clients come back. Management can see the monthly total but not which of the three moved it, how exposed the total is to a few large clients, or what a rate increase would leave behind after clients react. This report gives each question its own page, so a reader can move from the headline number to the reason behind it.',
+    ar: 'تعمل شركة الاستشارات بنظام الفاتورة بالساعة، لذا يتحرك إيرادها مع ثلاثة عوامل: عدد الخدمات المبيعة، والسعر الذي تُفوتر به كل خدمة، والعملاء الذين يعودون للشراء. يستطيع الإداري رؤية إجمالي الشهر، لكنه لا يعرف أي العوامل الثلاثة حرّكه، ولا مدى اعتماد الإجمالي على عدد قليل من العملاء الكبار، ولا ما يتبقى من الإيراد بعد رفع السعر إذا قلّ شراء العملاء. يخصص هذا التقرير صفحة لكل سؤال لينتقل القارئ من الرقم الرئيسي إلى سببه.'
+  },
+
+  questions: {
+    en: [
+      'What were total revenue, hours billed, services delivered and active clients in 2023?',
+      'How did revenue move month by month?',
+      'Did each monthly change come from selling more services, or from a higher value per service?',
+      'Which branches and departments produce the revenue, and is any of them underperforming?',
+      'How concentrated is revenue across 4,368 clients, and how much comes from the top 10%?',
+      'How does revenue per client change with how often a client buys?',
+      'Which clients are the largest, and what share of revenue do they hold?',
+      'How much revenue comes from each hourly-rate tier?',
+      'What happens to revenue if rates rise and clients buy fewer services?',
+      'At what elasticity does a rate increase stop adding revenue?'
+    ],
+
+    ar: [
+      'ما إجمالي الإيراد وعدد الساعات المفوترة والخدمات والعملاء النشطين في 2023؟',
+      'كيف تحرك الإيراد شهرًا بعد شهر؟',
+      'هل جاء التغير الشهري من بيع خدمات أكثر أم من قيمة أعلى للخدمة الواحدة؟',
+      'أي الفروع والأقسام ينتج الإيراد، وهل يوجد فرع أو قسم ضعيف الأداء؟',
+      'ما مدى تركز الإيراد بين 4,368 عميلًا، وما نصيب أعلى 10% من العملاء؟',
+      'كيف يتغير إيراد العميل الواحد مع تكرار شرائه؟',
+      'من أكبر العملاء، وما نصيبهم من الإيراد؟',
+      'ما نصيب كل فئة سعرية بالساعة من الإيراد؟',
+      'ماذا يحدث للإيراد إذا ارتفعت الأسعار وقلّ شراء العملاء؟',
+      'عند أي مرونة سعرية يتوقف رفع السعر عن زيادة الإيراد؟'
+    ]
+  },
+
+  dataset: {
+    en: 'Source: a practice dataset supplied with a Power BI course. The data is synthetic and does not describe a real firm; the analysis, the measures and the findings are my own. 48,000 service records covering 2023-01-01 to 2023-12-30, one row per billed service. Fields: service date and time, client name, branch, country and region, department, service type and description, hourly rate, hours and revenue. 4,368 distinct clients; four branches, shown in the report as EM, AM, AP and EA, where each code covers one country in the data (EM the United Kingdom, AM the United States, AP China, EA Nigeria); five departments (Advisory, Audit, Legal, Management, Tax); five hourly-rate tiers from $300 to $1,500; revenue equals hours multiplied by hourly rate on every row. A second table holds one row per client with its service count and total revenue, which is what the client pages use.',
+    ar: 'المصدر: بيانات تدريبية مرفقة بكورس Power BI. البيانات مولّدة ولا تصف شركة حقيقية، والتحليل والمقاييس والنتائج من عملي. 48,000 سجل خدمة خلال الفترة من 1 يناير إلى 30 ديسمبر 2023، سجل واحد لكل خدمة مفوترة. الحقول: تاريخ ووقت الخدمة، واسم العميل، والفرع، والدولة والمنطقة، والقسم، ونوع الخدمة ووصفها، وسعر الساعة، وعدد الساعات، والإيراد. 4,368 عميلًا مختلفًا، وأربعة فروع تظهر في التقرير بالرموز EM وAM وAP وEA، وكل رمز يغطي دولة واحدة في البيانات (EM المملكة المتحدة، وAM الولايات المتحدة، وAP الصين، وEA نيجيريا)، وخمسة أقسام (الاستشارات والمراجعة والقانون والإدارة والضرائب)، وخمس فئات سعرية بالساعة من 300 إلى 1,500 دولار، والإيراد يساوي الساعات مضروبة في سعر الساعة في كل سجل. ويوجد جدول ثانٍ بسجل لكل عميل يحتوي عدد خدماته وإجمالي إيراده، وهو المصدر الذي تعتمد عليه صفحات العملاء.'
+  },
+
+  methodology: {
+    en: [
+      'Loaded the service-level table (48,000 rows) from SQL Server into Power BI with Power Query.',
+      'Built a calendar table from the service date range and used it for all month-level time intelligence.',
+      'Wrote DAX measures for revenue, hours, services, active clients, revenue per service, realized hourly rate, hours per service and month-on-month change.',
+      'Split every month-on-month revenue change into a volume effect (the change in services sold, valued at last month rate per service) and a mix/value effect (the change in value per service, applied to this month volume).',
+      'Built a client table with one row per client, grouped clients into purchase-frequency segments (1-5, 6-10, 11-15 and 16+ services), and measured revenue and revenue share for each segment.',
+      'Measured concentration with a cumulative revenue curve by client decile, an equality line to compare against, and a top-10%-of-clients revenue share measure.',
+      'Built a what-if model where revenue equals price times volume: rate change, service-volume change and elasticity each have their own slicer, and the page returns scenario revenue and the change against actual.',
+      'Used a branch and department matrix and a decomposition tree to drill from total revenue into branch, department and rate tier.',
+      'Assembled six pages with page navigation: Home, Executive Overview, Branch | Department, Clients, Why?, What-If.'
+    ],
+
+    ar: [
+      'تحميل جدول الخدمات (48,000 سجل) من SQL Server إلى Power BI باستخدام Power Query.',
+      'بناء جدول تقويم من نطاق تواريخ الخدمات واستخدامه في كل حسابات الوقت على مستوى الشهر.',
+      'كتابة مقاييس DAX للإيراد والساعات والخدمات والعملاء النشطين وإيراد الخدمة وسعر الساعة المحقق والساعات لكل خدمة والتغير الشهري.',
+      'تفكيك كل تغير شهري في الإيراد إلى أثر حجم (تغير عدد الخدمات المبيعة بسعر الخدمة في الشهر السابق) وأثر مزيج وقيمة (تغير قيمة الخدمة مطبقة على حجم الشهر الحالي).',
+      'بناء جدول عملاء بسجل لكل عميل، وتقسيم العملاء إلى فئات حسب تكرار الشراء (1-5 و6-10 و11-15 و16 خدمة أو أكثر)، وقياس الإيراد ونصيبه لكل فئة.',
+      'قياس التركز بمنحنى إيراد تراكمي حسب عُشر العملاء، وخط مساواة للمقارنة، ومقياس لنصيب أعلى 10% من العملاء.',
+      'بناء نموذج سيناريو يفترض أن الإيراد يساوي السعر مضروبًا في الحجم: لكل من رفع السعر وتغير حجم الخدمات والمرونة شريط تمرير خاص، وتعرض الصفحة إيراد السيناريو والفرق عن الفعلي.',
+      'استخدام مصفوفة للفرع والقسم وشجرة تفكيك للتنقل من إجمالي الإيراد إلى الفرع ثم القسم ثم فئة السعر.',
+      'تجميع العمل في ست صفحات مع تنقل بينها: الرئيسية، والنظرة العامة، والفرع والقسم، والعملاء، ولماذا، وماذا لو.'
+    ]
+  },
+
+  findings: {
+    en: [
+      'Revenue for 2023 was $195.3M from 48,000 billed services and 216,782 hours: $4,069 per service, $901 realized per hour, and $44,716 per client across 4,368 clients, of which about 2,500 buy in any given month.',
+      'Revenue is stable rather than growing: every month landed between $14.9M (February) and $17.2M (March), and December closed at $15.9M, 1.1% below January.',
+      'The small year-end decline came from volume, not price: summing the monthly decomposition, volume took $278K out of revenue and value per service added $97K back, a net fall of $181K. The realized hourly rate stayed between $892 and $915 all year (January $896, December $909).',
+      'Client concentration is mild: the top 10% of clients (437 of 4,368) produced 21.8% of revenue, the top 1% produced 4.6%, the ten largest clients together 1.5%, and the largest single client 0.19%. This dataset does not follow the 80/20 pattern the Pareto page was built to test.',
+      'Revenue follows purchase frequency, not department: clients buying 16 or more services a year (10.2% of clients) produced 21.2% of revenue at $92,833 each, while clients buying 1-5 services (6.5% of clients) produced 2.5% at $17,553 each, a 5.3 times gap in revenue per client.',
+      'The rate tier matters more than the effort: the $1,500 per hour tier is 20.1% of services but 33.3% of revenue, while the $300 tier is 19.7% of services and 6.6% of revenue, and hours per service are nearly identical in every tier (4.50 to 4.54).',
+      'Departments and branches are almost identical: department revenue sits between $38.9M and $39.2M, a 19.9% to 20.1% share each, so there is no weak department to fix in this data. The EM branch carries 37.7% of revenue because it holds 37.5% of the services.',
+      'The what-if model breaks even at an elasticity equal to the rate change divided by one plus the rate change: a 10% rate rise keeps adding revenue up to elasticity 0.091, adds 4.5% at elasticity 0.5, and loses 1.0% at elasticity 1.0.',
+      'The next question the data cannot answer: there is no cost data, so the report measures revenue and not margin, and nothing records why a client buys more often, so the link between frequency and revenue is a pattern in this data, not a cause.'
+    ],
+
+    ar: [
+      'بلغ إيراد 2023 نحو 195.3 مليون دولار من 48,000 خدمة مفوترة و216,782 ساعة: 4,069 دولارًا للخدمة، و901 دولار للساعة المحققة، و44,716 دولارًا لكل عميل بين 4,368 عميلًا، منهم نحو 2,500 يشترون في أي شهر.',
+      'الإيراد مستقر لا ينمو: كل شهر وقع بين 14.9 مليون دولار (فبراير) و17.2 مليون دولار (مارس)، وأغلق ديسمبر على 15.9 مليون دولار بانخفاض 1.1% عن يناير.',
+      'الانخفاض الطفيف في نهاية العام جاء من الحجم لا من السعر: بجمع التفكيك الشهري، سحب الحجم 278 ألف دولار من الإيراد وأعادت قيمة الخدمة 97 ألف دولار، بصافي انخفاض 181 ألف دولار. وبقي سعر الساعة المحقق بين 892 و915 دولارًا طوال العام (يناير 896، ديسمبر 909).',
+      'تركز العملاء محدود: أعلى 10% من العملاء (437 من 4,368) أنتجوا 21.8% من الإيراد، وأعلى 1% أنتجوا 4.6%، وأكبر عشرة عملاء مجتمعين 1.5%، وأكبر عميل واحد 0.19%. هذه البيانات لا تتبع قاعدة 80/20 التي بُنيت صفحة باريتو لاختبارها.',
+      'الإيراد يتبع تكرار الشراء لا القسم: العملاء الذين اشتروا 16 خدمة أو أكثر في السنة (10.2% من العملاء) أنتجوا 21.2% من الإيراد بمتوسط 92,833 دولارًا للعميل، بينما عملاء 1-5 خدمات (6.5% من العملاء) أنتجوا 2.5% بمتوسط 17,553 دولارًا، أي فرق 5.3 أضعاف في إيراد العميل.',
+      'فئة السعر تؤثر أكثر من الجهد: فئة 1,500 دولار للساعة تمثل 20.1% من الخدمات و33.3% من الإيراد، بينما فئة 300 دولار تمثل 19.7% من الخدمات و6.6% من الإيراد، وعدد الساعات للخدمة متقارب في كل الفئات (بين 4.50 و4.54).',
+      'الأقسام والفروع متقاربة: إيراد القسم يقع بين 38.9 و39.2 مليون دولار، أي حصة من 19.9% إلى 20.1% لكل قسم، فلا يوجد قسم ضعيف يحتاج معالجة في هذه البيانات. وفرع EM يحمل 37.7% من الإيراد لأنه يحمل 37.5% من الخدمات.',
+      'نقطة التعادل في نموذج السيناريو عند مرونة تساوي نسبة رفع السعر مقسومة على واحد زائد نسبة الرفع: رفع السعر 10% يظل يزيد الإيراد حتى مرونة 0.091، ويضيف 4.5% عند مرونة 0.5، ويخسر 1.0% عند مرونة 1.0.',
+      'السؤال التالي الذي لا تجيب عنه البيانات: لا توجد بيانات تكلفة، فالتقرير يقيس الإيراد لا هامش الربح، ولا يوجد ما يفسر سبب تكرار شراء العميل، لذا فالعلاقة بين التكرار والإيراد نمط في هذه البيانات وليست سببًا.'
+    ]
+  },
+
+  deliverables: {
+    en: [
+      'Six-page interactive Power BI report with page navigation',
+      'Executive overview: revenue, hours, services, active clients and the monthly revenue trend',
+      'Branch and Department page: revenue matrix by branch and department, and revenue and service count by hourly-rate tier',
+      'Clients page: cumulative revenue curve against an equality line, top-10% revenue share, client segments by purchase frequency, and the ten largest clients',
+      'Why page: month-by-month price, volume and mix decomposition, plus a decomposition tree from revenue into branch, department and rate tier',
+      'What-If page: rate change, service volume and elasticity slicers returning scenario revenue and the change against actual, by branch',
+      'A documented DAX measure set covering revenue, hours, active clients, realized rate, month-on-month change, volume and mix effects, concentration and the scenario model'
+    ],
+
+    ar: [
+      'تقرير Power BI تفاعلي من ست صفحات مع تنقل بين الصفحات',
+      'نظرة عامة: الإيراد والساعات والخدمات والعملاء النشطون واتجاه الإيراد الشهري',
+      'صفحة الفرع والقسم: مصفوفة الإيراد حسب الفرع والقسم، والإيراد وعدد الخدمات حسب فئة السعر بالساعة',
+      'صفحة العملاء: منحنى إيراد تراكمي مقابل خط المساواة، ونصيب أعلى 10% من الإيراد، وفئات العملاء حسب تكرار الشراء، وأكبر عشرة عملاء',
+      'صفحة لماذا: تفكيك التغير الشهري إلى سعر وحجم ومزيج، وشجرة تفكيك من الإيراد إلى الفرع ثم القسم ثم فئة السعر',
+      'صفحة ماذا لو: أشرطة تمرير لرفع السعر وحجم الخدمات والمرونة تعرض إيراد السيناريو والفرق عن الفعلي حسب الفرع',
+      'مجموعة مقاييس DAX موثقة تغطي الإيراد والساعات والعملاء النشطين والسعر المحقق والتغير الشهري وأثر الحجم والمزيج والتركز ونموذج السيناريو'
+    ]
+  },
+
+  links: {
+    github: 'https://github.com/Ayman55mahmoud/consulting-revenue-analytics',
+    demo: '',
+    dataset: 'https://github.com/Ayman55mahmoud/consulting-revenue-analytics/blob/main/database.pbix'
+  },
+
+  thumbnail: 'https://raw.githubusercontent.com/Ayman55mahmoud/consulting-revenue-analytics/main/WhatsApp%20Image%202026-12-11%20at%202.54.29%20AM.png',
+
+
+  screenshots: [
+  "https://raw.githubusercontent.com/Ayman55mahmoud/consulting-revenue-analytics/main/Screenshot%202026-12-11%20021304.png",
+  "https://raw.githubusercontent.com/Ayman55mahmoud/consulting-revenue-analytics/main/Screenshot%202026-12-11%20021328.png",
+  "https://raw.githubusercontent.com/Ayman55mahmoud/consulting-revenue-analytics/main/Screenshot%202026-12-11%20021350.png",
+  "https://raw.githubusercontent.com/Ayman55mahmoud/consulting-revenue-analytics/main/Screenshot%202026-12-11%20021417.png"
+,"https://raw.githubusercontent.com/Ayman55mahmoud/consulting-revenue-analytics/main/Screenshot%202026-12-11%20021437.png"
+,"https://raw.githubusercontent.com/Ayman55mahmoud/consulting-revenue-analytics/main/Screenshot%202026-12-11%20021455.png"
+
+
+]
+
+},
+
+
+
+
+{
   id: 'employee-performance-dashboard',
 
   title: {
